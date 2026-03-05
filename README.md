@@ -1,4 +1,4 @@
-# Polymarket Automated Trading System
+# Nexus Quant — Polymarket Automated Trading System
 
 ## About the Project
 
